@@ -43,7 +43,7 @@ func processCSV(reader *csv.Reader) {
 
 
 func main() {
-    data, err := readCSVFile("data/2018_01_Sites_mobiles_2G_3G_4G_France_metropolitaine_L93_ver2(3).csv")
+    data, err := readCSVFile("csv/2018_01_Sites_mobiles_2G_3G_4G_France_metropolitaine_L93_ver2(3).csv")
     if err != nil {
         fmt.Println("Error reading file:", err)
         return
